@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+google-api-python-client
+telethon
+transformers
+sentencepiece
+tiktoken
+torch
+python-dotenv
+scikit-learn
+langdetect
+sentence-transformers
+yake
+aiosqlite
+httpx
